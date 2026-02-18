@@ -1,63 +1,63 @@
-Human–wildlife conflict is a serious problem in forest-border and rural areas.
-Wild animals like elephants, leopards, and wild boars often enter villages and roads.
-These incidents cause accidents, crop damage, and loss of human and animal lives.
-Traditional monitoring methods are manual and cannot provide early warnings.
-The Smart AI Wildlife Detection and Warning System uses AI-based cameras to detect animals in real time.
-When an animal is detected, instant alerts are sent to forest officers.
-At the same time, warning messages or sirens alert nearby people to stay in safe areas.
+Human–wildlife conflict is a serious problem in forest-border and rural areas.
+Wild animals like elephants, leopards, and wild boars often enter villages and roads.
+These incidents cause accidents, crop damage, and loss of human and animal lives.
+Traditional monitoring methods are manual and cannot provide early warnings.
+The Smart AI Wildlife Detection and Warning System uses AI-based cameras to detect animals in real time.
+When an animal is detected, instant alerts are sent to forest officers.
+At the same time, warning messages or sirens alert nearby people to stay in safe areas.
 Early detection helps prevent accidents and reduces human–wildlife conflict.
 
 ## Challenges of the Project
-Detecting animals accurately in low-light and bad weather conditions.
-Handling different animal sizes, shapes, and movements.
-Limited availability of labeled wildlife datasets.
-Avoiding false alerts caused by shadows or moving objects.
+Detecting animals accurately in low-light and bad weather conditions.
+Handling different animal sizes, shapes, and movements.
+Limited availability of labeled wildlife datasets.
+Avoiding false alerts caused by shadows or moving objects.
 Real-time processing with limited hardware resources.
 ## Objectives of the Project
-To develop an AI-based system for wildlife detection.
-To provide early warnings to prevent accidents and loss of life.
-To improve response time for forest authorities.
-To enhance public safety near forest areas.
+To develop an AI-based system for wildlife detection.
+To provide early warnings to prevent accidents and loss of life.
+To improve response time for forest authorities.
+To enhance public safety near forest areas.
 To support wildlife conservation using technology.
 ## Scope
-Focus on using AI and Computer Vision for real-time wildlife detection.
-Develop a deep learning model (YOLO/CNN) to identify wild animals from live camera feeds.
-Provide instant alerts to forest officers when animals are detected.
-Warn nearby people through sirens or mobile notifications to stay in safe areas.
+Focus on using AI and Computer Vision for real-time wildlife detection.
+Develop a deep learning model (YOLO/CNN) to identify wild animals from live camera feeds.
+Provide instant alerts to forest officers when animals are detected.
+Warn nearby people through sirens or mobile notifications to stay in safe areas.
 Improve response time and reduce human–wildlife conflict incidents.
 ## Target Audience
-Forest Department officials
-Wildlife conservation authorities
-People living near forest-border areas
+Forest Department officials
+Wildlife conservation authorities
+People living near forest-border areas
 Local administration and safety agencies
 ## Deliverables
-A trained and tested AI-based wildlife detection model.
-A real-time detection system using live camera input.
-Alert generation module for forest officers and public warnings.
+A trained and tested AI-based wildlife detection model.
+A real-time detection system using live camera input.
+Alert generation module for forest officers and public warnings.
 
 ## Inclusions
-Wildlife image and video data collection from datasets and camera traps.
-Image preprocessing and data augmentation.
-Development of animal detection models using YOLO/CNN.
-Integration of live camera feed with the AI model.
-Alert system using siren or mobile notification.
+Wildlife image and video data collection from datasets and camera traps.
+Image preprocessing and data augmentation.
+Development of animal detection models using YOLO/CNN.
+Integration of live camera feed with the AI model.
+Alert system using siren or mobile notification.
 Storage of detection data for future analysis.
 ## Exclusions
-No prediction of animal behavior or movement patterns.
-No direct animal tracking using GPS collars.
+No prediction of animal behavior or movement patterns.
+No direct animal tracking using GPS collars.
 No manual intervention in detection process.
 
 ## Data
-Use of publicly available wildlife image and video datasets.
-Live video feed captured from installed cameras.
+Use of publicly available wildlife image and video datasets.
+Live video feed captured from installed cameras.
 Preprocessing of data to improve detection accuracy.
 ## Limitations
-Detection accuracy may vary due to lighting and weather conditions.
-Limited dataset for certain animal species.
-Performance depends on camera quality and placement.
+Detection accuracy may vary due to lighting and weather conditions.
+Limited dataset for certain animal species.
+Performance depends on camera quality and placement.
 ## Model Generalizability
-The model may perform differently in new environments or unseen forest areas.
-Additional training data may be required for better generalization.
+The model may perform differently in new environments or unseen forest areas.
+Additional training data may be required for better generalization.
 
 ## Architecture Diagram/Flow
 
